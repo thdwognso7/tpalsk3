@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "title": "Project Delta: The Future of High-End Gaming",
+    "date": "2026-04-18",
+    "category": "Games",
+    "desc": "Exploring how next-gen hardware transforms the gaming landscape...",
+    "content": "Next-gen hardware is not just about more polygons; it's about simulation, lighting (Ray Tracing), and seamless integration. Project Delta aims to push these boundaries using the latest RTX technologies.\n\n### Key Features\n- Real-time physics simulation\n- AI-driven NPC behaviors\n- Global illumination at 60FPS+",
+    "image": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&q=80&w=1000"
+  },
+  {
+    "id": 2,
+    "title": "Neural Link: Interfacing with Quantum Systems",
+    "date": "2026-04-15",
+    "category": "Tech",
+    "desc": "A deep dive into the latest breakthroughs in neural computing interfaces.",
+    "content": "Quantum systems have reached a point where traditional interfaces are becoming the bottleneck. The Neural Link project seeks to establish a direct volumetric connection between human cognition and quantum error-corrected logical qubits.",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=1000"
+  },
+  {
+    "id": 3,
+    "title": "Cyberpunk Aesthetics in Modern Web Design",
+    "date": "2026-04-10",
+    "category": "Design",
+    "desc": "Why the neon-noir look is dominating the digital space in 2026.",
+    "content": "The aesthetics of the early internet were functional. Today, we seek immersion. Cyberpunk design uses high contrast, neon accents, and glassmorphism to create a 'lived-in' future feel.",
+    "image": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&q=80&w=1000"
+  }
+]

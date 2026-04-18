@@ -5,12 +5,14 @@ import Home from './pages/Home';
 import Tech from './pages/Tech';
 import Games from './pages/Games';
 import About from './pages/About';
+import PostDetail from './pages/PostDetail';
+import Write from './pages/Write';
 
 const Footer = () => (
   <footer className="footer container glass">
     <p>&copy; 2026 CYBERLOG. Build with <span>Wonkwang Mastery</span>.</p>
     <div className="footer-links">
-      <a href="https://github.com/thdwognso7/thdwogns07.git" target="_blank" rel="noreferrer">GitHub</a>
+      <a href="https://github.com/thdwognso7/tpalsk3.git" target="_blank" rel="noreferrer">GitHub</a>
       <a href="#">X (Twitter)</a>
       <a href="#">Discord</a>
     </div>
@@ -36,7 +38,7 @@ const Footer = () => (
 
 function App() {
   return (
-    <Router basename="/thdwogns07">
+    <Router basename="/tpalsk3">
       <Navbar />
       <main className="container">
         <Routes>
@@ -44,6 +46,8 @@ function App() {
           <Route path="/tech" element={<Tech />} />
           <Route path="/games" element={<Games />} />
           <Route path="/about" element={<About />} />
+          <Route path="/post/:id" element={<PostDetail />} />
+          <Route path="/write" element={<Write />} />
         </Routes>
       </main>
       <Footer />
